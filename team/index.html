@@ -23,31 +23,10 @@
 <meta content="Вступить в команду — Cloud.Seasons" name="twitter:title">
 <meta content="Ищем тестировщиков, модераторов Discord, дизайнеров и помощников. Заполните заявку." name="twitter:description">
 <meta content="https://cloudseasons.cc.cd/assets/og-image.png" name="twitter:image">
-<link href="/assets/logo.jpg" rel="icon" type="image/jpeg">
-<link href="/assets/logo.jpg" rel="shortcut icon">
-<link href="/assets/logo.jpg" rel="apple-touch-icon">
-<link rel="stylesheet" href="/assets/fonts/fonts.css">
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script id="tailwind-config">
-  tailwind.config = {
-    darkMode: "class",
-    theme: {
-      extend: {
-        colors: {
-          surface: "#0f131c",
-          panel: "#0a0d14",
-          primary: "#4d8bff",
-          "primary-dark": "#2563eb",
-          mint: "#26e19a"
-        },
-        fontFamily: {
-          sans: ["Plus Jakarta Sans", "sans-serif"],
-          headline: ["Space Grotesk", "sans-serif"]
-        }
-      }
-    }
-  };
-</script>
+<link href="/assets/favicon-32.png" rel="icon" type="image/png" sizes="32x32">
+<link href="/assets/favicon-32.png" rel="shortcut icon" type="image/png">
+<link href="/assets/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
+
 <style>
   html { scroll-behavior: smooth; }
   body {
@@ -170,14 +149,17 @@
   "isPartOf": { "@type": "WebSite", "name": "Cloud.Seasons", "url": "https://cloudseasons.cc.cd/" }
 }
 </script>
-<link rel="stylesheet" href="/transitions.css"></head>
+<link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site-team.css">
+</head>
 <body class="bg-[#0f131c] text-slate-200 font-sans antialiased min-h-screen selection:bg-primary/30 selection:text-white">
 <div id="site-header"></div>
-<script src="/header.js"></script>
+<script src="/header.js" defer></script>
 
 <main class="relative w-full overflow-hidden">
   <div class="absolute inset-x-0 top-0 h-[720px] pointer-events-none select-none overflow-hidden">
-    <img alt="" class="w-full h-full object-cover object-top opacity-55" src="/assets/background.png">
+    <img height="288" width="512" alt="" class="w-full h-full object-cover object-top opacity-55" src="/assets/background.webp" decoding="async" fetchpriority="high">
     <div class="absolute inset-0 bg-gradient-to-b from-[#0f131c]/35 via-[#0f131c]/80 to-[#0f131c]"></div>
     <div class="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-[#0f131c] to-transparent"></div>
   </div>
@@ -360,15 +342,15 @@
       </form>
     </div>
 
-    <p class="text-center text-xs text-slate-500 leading-relaxed mt-6">
-      Отправляя заявку, вы соглашаетесь с <a class="text-[#82aaff] hover:text-white transition-colors" href="/rules/">правилами проекта</a>.
+    <p class="text-center text-xs text-slate-400 leading-relaxed mt-6">
+      Отправляя заявку, вы соглашаетесь с <a class="text-[#82aaff] underline underline-offset-2 hover:text-white transition-colors" href="/rules/">правилами проекта</a>.
       Мы не публикуем заявки и не передаём контакты третьим лицам.
     </p>
   </div>
 </main>
 
 <div id="site-footer"></div>
-<script src="/footer.js"></script>
+<script src="/footer.js" defer></script>
 
 <script>
   (function () {

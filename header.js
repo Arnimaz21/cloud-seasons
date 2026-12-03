@@ -118,8 +118,8 @@
   mount.innerHTML =
     '<header class="cs-header">' +
       '<div class="cs-header-inner">' +
-        '<a class="cs-brand" href="/" aria-label="Cloud.Seasons — на главную">' +
-          '<span class="cs-brand-logo"><img src="/assets/logo.jpg" alt="Cloud.Seasons"></span>' +
+        '<a class="cs-brand" href="/">' +
+          '<span class="cs-brand-logo"><img src="/assets/logo-96.webp" alt="" width="40" height="40" decoding="async"></span>' +
           '<span class="cs-brand-text">' +
             '<span class="cs-wordmark">CLOUD<span class="cs-dot">.</span>SEASONS</span>' +
             '<span class="cs-sub">MINECRAFT PROJECT</span>' +
@@ -135,7 +135,7 @@
         "</button>" +
       "</div>" +
     "</header>" +
-    '<div class="cs-mobile-nav" id="cs-mobile-nav" aria-hidden="true">' +
+    '<div class="cs-mobile-nav" id="cs-mobile-nav" aria-hidden="true" inert>' +
       '<nav aria-label="Мобильная навигация">' + mobileNav + "</nav>" +
     "</div>";
 
@@ -148,6 +148,7 @@
     menuBtn.setAttribute("aria-label", open ? "Закрыть меню" : "Открыть меню");
     mobileNavEl.classList.toggle("is-open", open);
     mobileNavEl.setAttribute("aria-hidden", open ? "false" : "true");
+    if (open) { mobileNavEl.removeAttribute("inert"); } else { mobileNavEl.setAttribute("inert", ""); }
   }
 
   if (menuBtn && mobileNavEl) {

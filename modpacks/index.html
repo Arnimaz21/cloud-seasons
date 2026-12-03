@@ -7,13 +7,13 @@
 <meta content="index, follow" name="googlebot">
 <meta content="Cloud.Seasons, Cloud Seasons, Minecraft сервер Cloud.Seasons, сборки Cloud Seasons, майнкрафт сервер Cloud.Seasons, arnimaz21, mc.cloudseasons.cc.cd" name="keywords">
 <meta content="Arnimaz21" name="author">
-<link href="https://arnimaz21.github.io/" rel="canonical">
+<link href="https://cloudseasons.cc.cd/modpacks/" rel="canonical">
 <!-- Open Graph / Facebook -->
 <meta content="website" property="og:type">
 <meta content="Cloud.Seasons — Minecraft сервер и авторские сборки" property="og:title">
 <meta content="Авторские сборки Minecraft и открытый сервер Cloud.Seasons. Скачивай моды, подключайся по IP mc.cloudseasons.cc.cd и играй с друзьями. Гайды, поддержка, Discord-сообщество." property="og:description">
 <meta content="Cloud.Seasons" property="og:site_name">
-<meta content="https://arnimaz21.github.io/" property="og:url">
+<meta content="https://cloudseasons.cc.cd/" property="og:url">
 <meta content="https://cloudseasons.cc.cd/assets/og-image.png" property="og:image">
 <meta content="1200" property="og:image:width">
 <meta content="630" property="og:image:height">
@@ -25,47 +25,11 @@
 <meta content="Авторские сборки Minecraft и открытый сервер Cloud.Seasons. Скачивай моды, подключайся по IP mc.cloudseasons.cc.cd и играй с друзьями." name="twitter:description">
 <meta content="https://cloudseasons.cc.cd/assets/og-image.png" name="twitter:image">
 <!-- Favicons -->
-<link href="/assets/logo.jpg" rel="icon" type="image/jpeg">
-<link href="/assets/logo.jpg" rel="shortcut icon">
-<link href="/assets/logo.jpg" rel="apple-touch-icon">
+<link href="/assets/favicon-32.png" rel="icon" type="image/png" sizes="32x32">
+<link href="/assets/favicon-32.png" rel="shortcut icon" type="image/png">
+<link href="/assets/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180">
 <!-- Fonts & Icons -->
-<link rel="stylesheet" href="/assets/fonts/fonts.css">
 
-
-
-
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script id="tailwind-config">
-  tailwind.config = {
-    darkMode: "class",
-    theme: {
-      extend: {
-        colors: {
-          surface: "#0f131c",
-          background: "#0f131c",
-          "surface-dim": "#0a0d14",
-          "surface-container": "#151923",
-          "surface-container-high": "#1c212e",
-          "surface-container-highest": "#282e3f",
-          primary: "#4d8bff",
-          "primary-container": "#2563eb",
-          "primary-fixed": "#afc6ff",
-          secondary: "#a78bfa",
-          "secondary-container": "#5127ad",
-          tertiary: "#26e19a",
-          "on-surface": "#e2e8f0",
-          "on-surface-variant": "#94a3b8",
-          outline: "#475569"
-        },
-        fontFamily: {
-          sans: ["Plus Jakarta Sans", "sans-serif"],
-          headline: ["Space Grotesk", "sans-serif"],
-          mono: ["Space Grotesk", "monospace"]
-        }
-      }
-    }
-  };
-</script>
 <style>
   html {
     scroll-behavior: smooth;
@@ -102,8 +66,8 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://arnimaz21.github.io/#website",
-      "url": "https://arnimaz21.github.io/",
+      "@id": "https://cloudseasons.cc.cd/#website",
+      "url": "https://cloudseasons.cc.cd/",
       "name": "Cloud.Seasons",
       "alternateName": ["Cloud Seasons", "CloudSeasons"],
       "description": "Веб-портал сервера Minecraft и авторских сборок Cloud.Seasons.",
@@ -111,27 +75,30 @@
     },
     {
       "@type": "Organization",
-      "@id": "https://arnimaz21.github.io/#organization",
+      "@id": "https://cloudseasons.cc.cd/#organization",
       "name": "Cloud.Seasons",
-      "url": "https://arnimaz21.github.io/",
-      "logo": "https://cloudseasons.cc.cd/assets/logo.jpg",
+      "url": "https://cloudseasons.cc.cd/",
+      "logo": "https://cloudseasons.cc.cd/assets/logo-96.webp",
       "sameAs": ["https://discord.gg/EJnDZhfPxQ"]
     }
   ]
 }
 </script>
-<meta content="web_standard" name="shell-type"><link rel="stylesheet" href="/transitions.css"></head>
+<meta content="web_standard" name="shell-type"><link rel="preload" href="/assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
 <body class="bg-[#0f131c] text-[#e2e8f0] font-sans antialiased relative min-h-screen flex flex-col justify-between selection:bg-primary/30 selection:text-primary-fixed">
 <!-- FIXED NAVBAR -->
 <div id="site-header"></div>
-<script src="/header.js"></script>
+<script src="/header.js" defer></script>
 <!-- TOP WRAPPER -->
 <div class="relative w-full overflow-hidden">
 <!-- HERO SECTION WITH FULL-SCREEN SKY BACKGROUND -->
 <div class="relative w-full z-10 pt-20">
 <!-- Sky Art Backdrop: edge-to-edge from top with smooth gradient dissolution -->
 <div class="sky-hero-mask absolute inset-x-0 top-0 z-0 h-[880px] md:h-[1050px] w-full select-none pointer-events-none overflow-hidden">
-<img alt="Cloud.Seasons Island Sky" class="w-full h-full object-cover object-top filter brightness-[0.98] contrast-[1.02]" src="/assets/background.png">
+<img height="288" width="512" alt="Cloud.Seasons Island Sky" class="w-full h-full object-cover object-top filter brightness-[0.98] contrast-[1.02]" src="/assets/background.webp" decoding="async" fetchpriority="high">
 <!-- Atmospheric gradients blending into #0f131c -->
 <div class="absolute inset-0 bg-gradient-to-b via-[#0f131c]/60 to-[#0f131c] bg-[#0f131c]/10 from-[#0f131c]/10"></div>
 <div class="absolute inset-x-0 bottom-0 h-96 bg-gradient-to-t from-[#0f131c] via-[#0f131c]/90 to-transparent"></div>
@@ -183,7 +150,7 @@
 <div class="lg:col-span-6 relative flex items-center bg-[#141824]/95 border border-white/10 rounded-2xl backdrop-blur-md px-4 py-3.5 focus-within:border-[#4d8bff]/40 focus-within:bg-surface-container transition-all"><svg class="w-5 h-5 text-white/50 shrink-0 mr-3 pointer-events-none" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line></svg><input class="w-full bg-transparent text-white placeholder:text-slate-400 font-body-md text-body-md focus:outline-none" id="modpackSearch" placeholder="Поиск" style="border: medium; outline: none; box-shadow: none;" type="text"></div>
 <!-- Sorting & Display Specs -->
 <div class="lg:col-span-6 flex flex-wrap sm:flex-nowrap items-center justify-between lg:justify-end gap-3">
-<div class="relative flex items-center gap-2 bg-[#141824]/95 hover:bg-[#161b29]/90 border border-white/10 rounded-2xl px-4 py-2.5 backdrop-blur-md transition-all"><span class="material-symbols-outlined text-primary text-base shrink-0">tune</span><span class="font-label-sm text-label-sm text-slate-400 uppercase tracking-wider hidden sm:inline">Сортировка:</span><select class="bg-transparent text-white font-label-md text-label-md cursor-pointer focus:outline-none pr-1 appearance-none" style="border: medium; outline: none; box-shadow: none;"><option class="bg-[#141824] text-white" value="latest">Сначала актуальные</option><option class="bg-[#141824] text-white" value="version">По версии Minecraft</option><option class="bg-[#141824] text-white" value="popular">По популярности</option></select><span class="material-symbols-outlined text-slate-400 text-sm pointer-events-none -ml-1">expand_more</span></div>
+<div class="relative flex items-center gap-2 bg-[#141824]/95 hover:bg-[#161b29]/90 border border-white/10 rounded-2xl px-4 py-2.5 backdrop-blur-md transition-all"><span class="material-symbols-outlined text-primary text-base shrink-0">tune</span><span class="font-label-sm text-label-sm text-slate-400 uppercase tracking-wider hidden sm:inline">Сортировка:</span><select aria-label="Сортировка сборок" class="bg-transparent text-white font-label-md text-label-md cursor-pointer focus:outline-none pr-1 appearance-none" style="border: medium; outline: none; box-shadow: none;"><option class="bg-[#141824] text-white" value="latest">Сначала актуальные</option><option class="bg-[#141824] text-white" value="version">По версии Minecraft</option><option class="bg-[#141824] text-white" value="popular">По популярности</option></select><span class="material-symbols-outlined text-slate-400 text-sm pointer-events-none -ml-1">expand_more</span></div>
 <a class="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-surface-container-high/80 hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-all shadow-sm border border-white/10" href="../join/">
 <span class="material-symbols-outlined text-primary text-base">help</span>
             Инструкция по установке
@@ -199,7 +166,7 @@
 </div>
 <!-- SECTION 6: FOOTER -->
 <div id="site-footer"></div>
-<script src="/footer.js"></script>
+<script src="/footer.js" defer></script>
 <!-- SECTION 7: INTERACTIVE ABOUT PROJECT MODAL DIALOG -->
 <div aria-hidden="true" aria-labelledby="modalTitle" aria-modal="true" class="fixed inset-0 z-50 items-center justify-center p-4 sm:p-6 transition-all duration-300 ease-out opacity-0 pointer-events-none hidden" id="aboutModal" role="dialog" style="display: none;">
 <!-- Backdrop Blur with dark gradient -->
@@ -269,7 +236,7 @@
 <!-- Arnimaz21 card -->
 <div class="p-3.5 rounded-2xl bg-[#0f131c]/70 border border-white/5 flex items-center gap-3.5 hover:border-white/10 transition-colors">
 <div class="w-14 h-14 rounded-xl bg-[#141824] border border-[#4d8bff]/30 overflow-hidden flex items-center justify-center shrink-0 shadow-inner p-1">
-<img alt="Arnimaz21" class="w-full h-full object-contain filter drop-shadow" src="/assets/arnimaz21.png">
+<img height="160" width="160" alt="Arnimaz21" class="w-full h-full object-contain filter drop-shadow" src="/assets/arnimaz21-160.webp" decoding="async" loading="lazy">
 </div>
 <div class="min-w-0 flex flex-col justify-center">
 <div class="font-headline text-sm font-bold text-white flex items-center gap-2">
@@ -283,7 +250,7 @@
 <!-- Linqsha card -->
 <div class="p-3.5 rounded-2xl bg-[#0f131c]/70 border border-white/5 flex items-center gap-3.5 hover:border-white/10 transition-colors">
 <div class="w-14 h-14 rounded-xl bg-[#141824] border border-[#4d8bff]/30 overflow-hidden flex items-center justify-center shrink-0 shadow-inner p-1">
-<img alt="Linqsha Skin" class="w-full h-full object-contain filter drop-shadow" src="/assets/linqsha.png">
+<img height="160" width="160" alt="Linqsha Skin" class="w-full h-full object-contain filter drop-shadow" src="/assets/linqsha-160.webp" decoding="async" loading="lazy">
 </div>
 <div class="min-w-0 flex flex-col justify-center">
 <div class="font-headline text-sm font-bold text-white flex items-center gap-2">

@@ -69,7 +69,7 @@
         '<div class="cs-footer-grid">' +
           '<div class="cs-footer-brand">' +
             '<div class="cs-footer-logo-row">' +
-              '<div class="cs-footer-logo"><img src="/assets/logo.jpg" alt="Cloud.Seasons" loading="lazy"></div>' +
+              '<div class="cs-footer-logo"><img src="/assets/logo-96.webp" alt="Cloud.Seasons" width="40" height="40" loading="lazy" decoding="async"></div>' +
               '<span class="cs-footer-title">Cloud.Seasons</span>' +
             "</div>" +
             '<p class="cs-footer-desc">Уникальный проект с авторскими сборками и открытым сервером</p>' +
